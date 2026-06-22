@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spesial Untukmu ✨</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Sofia&family=Poppins:wght@300;400;600&display=swap');
+    </style>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            background-color: #12001e; 
+            background-image: 
+                linear-gradient(rgba(12, 0, 20, 0.75), rgba(5, 0, 10, 0.93)), 
+                url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgdmlld0JveD0iMCAwIDYwIDYwIj48ZyBmaWxsPSIjZmY4MDhiIiBmaWxsLW9wYWNpdHk9IjAuMTUiPjxwYXRoIGQ9Ik0zMCAwYzE2LjU3IDAgMzAgMTMuNDMgMzAgMzBzLTEzLjQzIDMwLTMwIDMwUzAgNDYuNTcgMCAzMFMxMy40MyAwIDMwIDB6bTAgMTBDMTUuNDMgMTAtMCAyNS40MyAwIDQwczE1LjQzIDMwIDMwIDMwczMwLTE1LjQzIDMwLTMwUzQ0LjU3IDEwIDMwIDEwek0xNSAyMEM3LjczIDIwIDAgMjtwMTMgMCAzNXM3LjczIDE1IDE1IDE1czE1LTcuNzMgMTUtMTVTNDUuMjcgMjAgMTUgMjB6bTMwIDBDNDUuMjcgMjAgMzAgMjtwMTMgMzAgMzVzNy43MyAxNSAxNSAxNXMxNS03LjczIDE1LTE1UzUyLjI3IDIwIDQ1IDIwek0zMCAzMEMpNS40MyAzMCAwIDQ1LjQzIDAgNjBzMTUuNDMgMzAgMzAgMzBzMzAtMTUuNDMgMzAtMzBTNDQuNTcgMzAgMzAgMzB6bS0xNSA0MGM3LjczIDQwIDE1IDQ3LjczIDE1IDU1cy03LjczIDE1LTE1UkM3LjczIDQwIDE1IDQwem0zMCAwQzUyLjI3IDQwIDQ1IDQ3LjczIDEifQ=='); 
+            background-size: cover, 60px 60px; 
+            color: #ffffff;
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            overflow-y: auto;
+            padding: 20px 0;
+            transition: background 1.2s, opacity 2s ease; 
+            opacity: 1; 
+        }
+        
+        body.the-grand-finale {
+            opacity: 0; 
+            background-color: #000000 !important;
+            background-image: none !important;
+        }
+
+        .container {
+            text-align: center;
+            padding: 20px;
+            max-width: 450px;
+            width: 100%;
+            position: relative;
+            z-index: 10;
+        }
+        
+        /* ================= ANIMASI TULIP MEKAR KRONOLOGIS ================= */
+        .tulip-container {
+            width: 180px; height: 220px;
+            margin: 30px auto; cursor: pointer;
+            position: relative; transition: transform 0.3s;
+        }
+        .tulip-container:hover { transform: scale(1.05); }
+        
+        .tulip-glow {
+            position: absolute; top: 25%; left: 15%;
+            width: 130px; height: 130px;
+            background: radial-gradient(circle, rgba(255, 105, 180, 0.6) 0%, transparent 70%);
+            z-index: 1; animation: denyutAura 2s infinite alternate ease-in-out;
+            border-radius: 50%;
+        }
+        @keyframes denyutAura {
+            0% { transform: scale(0.9); opacity: 0.5; }
+            100% { transform: scale(1.25); opacity: 0.9; filter: drop-shadow(0 0 20px #ff4081); }
+        }
+
+        .tulip-svg { width: 100%; height: 100%; position: relative; z-index: 2; }
+        
+        .tulip-stem {
+            stroke-dasharray: 100; stroke-dashoffset: 100;
+            animation: tumbuhBatang 1.2s forwards cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .petal-center {
+            transform-origin: 90px 140px; opacity: 0;
+            animation: tumbuhTengah 1.5s 1s forwards cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .petal-left {
+            transform-origin: 90px 140px; opacity: 0;
+            animation: mekarKiri 1.8s 2.2s forwards cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .petal-right {
+            transform-origin: 90px 140px; opacity: 0;
+            animation: mekarKanan 1.8s 2.2s forwards cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        @keyframes tumbuhBatang { 100% { stroke-dashoffset: 0; } }
+        @keyframes tumbuhTengah { 
+            0% { transform: scale(0.3) translateY(40px); opacity: 0; } 
+            100% { transform: scale(1) translateY(0); opacity: 1; filter: drop-shadow(0 0 8px rgba(213, 0, 249, 0.6)); } 
+        }
+        @keyframes mekarKiri { 
+            0% { transform: rotate(0deg) scale(0.7); opacity: 0; } 
+            100% { transform: rotate(-26deg) scale(1); opacity: 1; filter: drop-shadow(-4px 0 8px rgba(255, 23, 68, 0.5)); } 
+        }
+        @keyframes mekarKanan { 
+            0% { transform: rotate(0deg) scale(0.7); opacity: 0; } 
+            100% { transform: rotate(26deg) scale(1); opacity: 1; filter: drop-shadow(4px 0 8px rgba(255, 23, 68, 0.5)); } 
+        }
+
+        .label-klik { font-size: 0.8rem; color: #ffb7c5; letter-spacing: 1px; animation: kedip 1.5s infinite alternate; margin-top: 10px; }
+        @keyframes kedip { from { opacity: 0.4; } to { opacity: 1; } }
+
+        #fase1 h1 { font-size: 1.35rem; font-weight: 400; letter-spacing: 2px; line-height: 1.8; color: #ffb7c5; text-shadow: 0 0 10px rgba(255,183,197,0.3); }
+
+        /* --- FASE KUIS TOMBOL REFLEX --- */
+        #box-kuis {
+            display: none; background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px);
+            padding: 30px 20px; border-radius: 20px; border: 1px solid rgba(255, 183, 197, 0.3); position: relative;
+        }
+        #box-kuis h2 { font-size: 1.2rem; color: #ffb7c5; margin-bottom: 30px; letter-spacing: 1px; }
+        .area-tombol { display: flex; justify-content: center; gap: 30px; margin-top: 20px; min-height: 120px; position: relative; }
+        .btn-iya {
+            padding: 12px 35px; background: #00e676; color: #000; border: none; border-radius: 12px;
+            font-size: 1.1rem; font-weight: bold; cursor: pointer; transition: transform 0.2s; height: 50px; z-index: 10;
+        }
+        .btn-iya:hover { transform: scale(1.1); }
+        .btn-tidak {
+            padding: 12px 35px; background: #ff4081; color: #fff; border: none; border-radius: 12px;
+            font-size: 1.1rem; font-weight: bold; cursor: pointer; position: absolute;
+            transition: all 0.1s cubic-bezier(0.19, 1, 0.22, 1); z-index: 99; height: 50px; box-shadow: 0 5px 15px rgba(255, 64, 129, 0.4);
+        }
+        #feedback-kuis { color: #ffeb3b; font-size: 0.95rem; margin-top: 20px; min-height: 25px; }
+
+        /* --- FASE 2: BINGKAI SURAT --- */
+        #konten-utama { display: none; opacity: 0; transition: opacity 1s ease-in-out; }
+        .flower-frame {
+            background: rgba(255, 183, 197, 0.08); border: 2px solid rgba(255, 183, 197, 0.25); border-radius: 30px;
+            padding: 35px 22px; position: relative; margin-bottom: 30px; overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.4), inset 0 0 20px rgba(255, 183, 197, 0.1);
+        }
+        .flower-frame::before, .flower-frame::after { content: '🌸'; position: absolute; font-size: 25px; opacity: 0.7; }
+        .flower-frame::before { top: 12px; left: 12px; transform: rotate(-15deg); }
+        .flower-frame::after { bottom: 12px; right: 12px; transform: rotate(15deg); }
+
+        .surat {
+            font-family: 'Sofia', cursive; font-size: 1.35rem; line-height: 1.6; color: #f5f5f5;
+            text-align: left; margin-bottom: 20px; position: relative; z-index: 2; letter-spacing: 0.5px;
+        }
+        .notes-title { font-size: 0.9rem; color: #ffb7c5; margin-top: 15px; letter-spacing: 1px; font-weight: 300; position: relative; z-index: 2;}
+        .notes-hearts { display: flex; justify-content: center; gap: 20px; margin: 15px 0; position: relative; z-index: 2;}
+        .heart-click { font-size: 35px; cursor: pointer; transition: transform 0.3s; display: inline-block; }
+        .heart-click:hover { transform: scale(1.3); }
+        .nota-box {
+            background: rgba(0, 0, 0, 0.5); border-radius: 15px; padding: 0; max-height: 0; overflow: hidden; opacity: 0;
+            transition: all 0.5s ease; text-align: center; font-family: 'Sofia', cursive; font-size: 1.15rem; line-height: 1.5;
+        }
+        .nota-box.aktif { padding: 15px; max-height: 130px; opacity: 1; border: 1px dashed #ffb7c5; margin-bottom: 10px; position: relative; z-index: 2;}
+        
+        /* --- COUNTDOWN BOX --- */
+        .countdown-title { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2px; color: #ffb7c5; margin-bottom: 10px; }
+        .waktu { display: flex; justify-content: space-around; background: rgba(255, 183, 197, 0.1); padding: 15px; border-radius: 15px; transition: all 0.3s; }
+        .waktu-box { font-size: 1.5rem; font-weight: bold; min-width: 60px; }
+        .waktu-box span { display: block; font-size: 0.7rem; color: #aaa; }
+        
+        /* --- FLOATING ELEMENTS --- */
+        .panik { background: rgba(255, 0, 0, 0.3) !important; border: 2px solid #ff3d00; animation: getar 0.1s infinite alternate; color: #ffea00; }
+        @keyframes getar { 0% { transform: translate(1px, 1px) rotate(0deg); } 100% { transform: translate(-1px, -2px) rotate(-1deg); } }
+        @keyframes gempa { 0%, 100% { transform: translate(0, 0); } 20% { transform: translate(-10px, 10px); } 40% { transform: translate(10px, -10px); } 60% { transform: translate(-10px, -10px); } 80% { transform: translate(10px, 10px); } }
+        
+        .floating-petal { position: fixed; bottom: -50px; pointer-events: none; animation: terbang 4.2s linear forwards; opacity: 0.6; z-index: 1; }
+        @keyframes terbang {
+            0% { transform: translateY(0) scale(0) rotate(0deg); opacity: 0; }
+            10% { opacity: 0.75; }
+            90% { opacity: 0.75; }
+            100% { transform: translateY(-115vh) scale(1.3) rotate(360deg); opacity: 0; }
+        }
+
+        /* --- FASE 3: MEGA GALERI (MENDUKUNG FOTO & VIDEO) --- */
+        #layar-hbd {
+            display: none; opacity: 0; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: linear-gradient(135deg, rgba(26, 0, 38, 0.85) 0%, rgba(5, 0, 10, 0.96) 100%); z-index: 9999;
+            overflow-y: auto; padding: 40px 20px; transition: opacity 1s ease; flex-direction: column; align-items: center;
+        }
+        .kartu-hbd {
+            background: rgba(255, 255, 255, 0.08); backdrop-filter: blur(20px); border: 2px solid #ffb7c5;
+            padding: 40px 20px; border-radius: 30px; text-align: center; box-shadow: 0 30px 60px rgba(0,0,0,0.8);
+            transform: scale(0.3); transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275); max-width: 400px; width: 100%; margin-bottom: 40px;
+        }
+        .giant-heart { font-size: 70px; animation: detakJantung 0.6s infinite alternate; margin-bottom: 10px; }
+        @keyframes detakJantung { from { transform: scale(1); } to { transform: scale(1.2); } }
+        .text-hbd { font-size: 1.8rem; font-weight: 900; color: #fff; text-shadow: 0 0 15px #ffb7c5, 0 0 30px #ff4081; margin: 15px 0; }
+        .subtext-hbd { font-size: 1rem; color: #ffb7c5; font-weight: 300; line-height: 1.6; }
+
+        .mega-gallery-title { font-size: 1.4rem; color: #ffb7c5; letter-spacing: 3px; font-weight: bold; margin-bottom: 25px; text-shadow: 0 0 10px rgba(255,183,197,0.5); }
+        .wrapper-galeri-30 { display: flex; flex-direction: column; gap: 30px; width: 100%; max-width: 400px; align-items: center; padding-bottom: 30px; }
+        
+        .polaroid-30 { background: white; padding: 12px 12px 25px 12px; box-shadow: 0px 15px 30px rgba(0,0,0,0.7); border-radius: 4px; width: 90%; transition: transform 0.4s; }
+        .polaroid-30:nth-child(3n+1) { transform: rotate(-4deg); }
+        .polaroid-30:nth-child(3n+2) { transform: rotate(3deg); }
+        .polaroid-30:nth-child(3n+3) { transform: rotate(-2deg); }
+        .polaroid-30:hover { transform: rotate(0deg) scale(1.05); z-index: 10; }
+        
+        /* Set standar ukuran foto & video agar serasi di dalam frame */
+        .polaroid-30 img, .polaroid-30 video { width: 100%; height: 280px; object-fit: cover; border: 1px solid #ddd; border-radius: 2px; }
+        .polaroid-30 .caption-30 { color: #222; font-size: 1rem; font-weight: bold; margin-top: 12px; text-align: center; }
+
+        /* ================= OUTRO THEATRE BOX ================= */
+        .theatre-container { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; max-width: 440px; margin-top: 50px; margin-bottom: 90px; position: relative; }
+        .pilar-tirai { display: flex; flex-direction: column; gap: 8px; font-size: 18px; opacity: 0; transition: all 1s ease; }
+        .outro-box {
+            flex-grow: 1; background: rgba(0, 0, 0, 0.73); border: 3px double #ff4081; padding: 35px 20px; border-radius: 25px; text-align: center;
+            opacity: 0; transform: scale(0.3) rotate(-5deg); transition: all 1.2s cubic-bezier(0.175, 0.885, 0.32, 1.4); max-width: 330px;
+        }
+        .theatre-container.reveal-theatre .outro-box {
+            opacity: 1; transform: scale(1) rotate(0deg); background: linear-gradient(135deg, rgba(43, 8, 19, 0.75) 0%, rgba(26, 0, 38, 0.75) 100%);
+            backdrop-filter: blur(15px); border-color: #ffb7c5; box-shadow: 0 0 40px rgba(255, 64, 129, 0.6), inset 0 0 20px rgba(255, 183, 197, 0.2);
+        }
+        .theatre-container.reveal-theatre .pilar-tirai { opacity: 1; animation: pestaPendaranEstetikTulip 1s infinite alternate ease-in-out; }
+        @keyframes pestaPendaranEstetikTulip { from { text-shadow: 0 0 5px #ff4081, 0 0 10px #ffb7c5; filter: brightness(0.8); } to { text-shadow: 0 0 15px #e100ff, 0 0 25px #ffb7c5, 0 0 30px #ff4081; filter: brightness(1.4); } }
+        
+        .outro-box p { font-family: 'Sofia', cursive; font-size: 1.35rem; line-height: 1.6; color: #fff; font-weight: 400; margin: 0; text-shadow: 0 0 10px rgba(255,183,197,0.5); letter-spacing: 0.5px; }
+        .closing-label { font-size: 0.75rem; color: #bbb; margin-top: 30px; letter-spacing: 1px; font-weight: 300; font-family: 'Poppins', sans-serif; }
+        .pulsing-heart-outro { font-size: 60px; margin-top: 10px; display: inline-block; animation: detakOutro 0.6s infinite alternate ease-in-out; cursor: pointer; transition: transform 0.3s; }
+        .pulsing-heart-outro:hover { transform: scale(1.4) rotate(10deg); filter: drop-shadow(0 0 30px #ff4081); }
+        @keyframes detakOutro { from { transform: scale(1); filter: drop-shadow(0 0 2px #ff4081); } to { transform: scale(1.3); filter: drop-shadow(0 0 20px #ff4081); } }
+    </style>
+</head>
+<body id="body-screen">
+
+    <audio id="laguRomantis" src="lagu.mp3" loop></audio>
+
+    <div class="container" id="box-konten">
+        <div id="fase1">
+            <h1>Hi cantik,<br>someone left a blooming surprise for you...</h1>
+            
+            <div class="tulip-container" onclick="bukaKado()">
+                <div class="tulip-glow"></div>
+                <svg class="tulip-svg" viewBox="0 0 180 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path class="tulip-stem" d="M90 140 C90 170 100 190 95 220" stroke="#4caf50" stroke-width="5" stroke-linecap="round"/>
+                    <path d="M93 180 C70 170 55 150 45 130 C60 145 80 165 92 180" fill="#388e3c" opacity="0.9"/>
+                    <path d="M94 170 C115 160 130 140 140 120 C125 135 105 155 93 170" fill="#388e3c" opacity="0.9"/>
+                    
+                    <path class="petal-center" d="M90 50 C65 80 70 140 90 140 C110 140 115 80 90 50" fill="url(#gradTengah)"/>
+                    <path class="petal-left" d="M90 52 C55 70 50 130 90 140 C65 115 65 85 90 52" fill="url(#gradKiri)"/>
+                    <path class="petal-right" d="M90 52 C125 70 130 130 90 140 C115 115 115 85 90 52" fill="url(#gradKanan)"/>
+                    
+                    <defs>
+                        <linearGradient id="gradTengah" x1="90" y1="50" x2="90" y2="140" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#ff1744"/><stop offset="50%" stop-color="#ff4081"/><stop offset="100%" stop-color="#d500f9"/>
+                        </linearGradient>
+                        <linearGradient id="gradKiri" x1="70" y1="52" x2="90" y2="140" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#ff80ab"/><stop offset="70%" stop-color="#ff4081"/><stop offset="100%" stop-color="#880e4f"/>
+                        </linearGradient>
+                        <linearGradient id="gradKanan" x1="110" y1="52" x2="90" y2="140" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#ff80ab"/><stop offset="70%" stop-color="#ff4081"/><stop offset="100%" stop-color="#880e4f"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <div class="label-klik">🌸 Klik Tulip Untuk Membuka 🌸</div>
+            </div>
+        </div>
+
+        <div id="box-kuis">
+            <h2>Kuis Dulu<br><b>Al ganteng atau tidak?</b></h2>
+            <div class="area-tombol" id="area-pagar">
+                <button class="btn-iya" onclick="pilihIya()">Iyaaa</button>
+                <button class="btn-tidak" id="tombol-tidak" 
+                        onmouseenter="terbangKilat()" 
+                        onmousemove="terbangKilat()" 
+                        ontouchstart="terbangKilat()" 
+                        onclick="terbangKilat()">Tidak</button>
+            </div>
+            <div id="feedback-kuis"></div>
+        </div>
+
+        <div id="konten-utama">
+            <div style="font-size: 50px; margin-bottom: 10px;">💖</div>
+            
+            <div class="flower-frame">
+                <div class="surat" id="teksSurat"></div>
+                <div class="notes-title">Klik hati di bawah untuk pesan rahasia:</div>
+                <div class="notes-hearts">
+                    <div class="heart-click" onclick="bukaNota(1)">❤️</div>
+                    <div class="heart-click" onclick="bukaNota(2)">💖</div>
+                    <div class="heart-click" onclick="bukaNota(3)">✨</div>
+                </div>
+                <div id="box-nota" class="nota-box"></div>
+            </div>
+
+            <div class="countdown-title">Menuju Hari Spesialmu ✨</div>
+            <div class="waktu" id="boxWaktu">
+                <div class="waktu-box"><div id="hari">00</div><span>Hari</span></div>
+                <div class="waktu-box"><div id="jam">00</div><span>Jam</span></div>
+                <div class="waktu-box"><div id="menit">00</div><span>Menit</span></div>
+                <div class="waktu-box"><div id="detik">30</div><span>Detik</span></div> </div>
+        </div>
+    </div>
+
+    <div id="layar-hbd" onscroll="deteksiScrollReveal()">
+        <div class="kartu-hbd" id="kartu">
+            <div class="giant-heart">💝</div>
+            <h2 class="text-hbd">HAPPY BIRTHDAY SAYANGKU🎉</h2>
+            <p class="subtext-hbd">Selamat ulang tahun buat cewek tercantik, ter-the best, dan paling berharga di hidupku. Semoga harimu penuh kebahagiaan selalu🥳💖</p>
+        </div>
+
+        <div class="mega-gallery-title">Our Memory Lane 🎞️✨</div>
+        
+        <div class="wrapper-galeri-30" id="galeri-induk-30"></div>
+
+        <div class="theatre-container" id="bingkai-theatre">
+            <div class="pilar-tirai"><span>💖</span><span>🌸</span><span>❤️</span><span>✨</span><span>💖</span><span>🌸</span></div>
+            
+            <div class="outro-box">
+                <p id="teks-final-jalan"></p>
+                <div class="closing-label">Klik hati ini untuk menutup kado... 🤍</div>
+                <div class="pulsing-heart-outro" onclick="grandFinaleClose()">❤️</div>
+            </div>
+            
+            <div class="pilar-tirai"><span>💖</span><span>🌸</span><span>❤️</span><span>✨</span><span>💖</span><span>🌸</span></div>
+        </div>
+    </div>
+
+    <script>
+        const pesanCinta = "Selamat menyambut bulan kelahiranmu, Sayang... ✨ Nggak terasa hari ini adalah hari kelahiranmu, hari di mana dunia kehadiran orang paling baik dan paling berharga buat aku. Makasih ya udah selalu ada dan jadi alasan aku buat senyum setiap hari. Website ini sengaja aku bikin khusus buat kamu, sebagai pembuka kejutan. I love you so much! ❤️";
+        const pesanOutroAkhir = "Dan semua foto di atas adalah bukti kecil betapa berharganya setiap detik yang sa lewati sama kamu... Semoga di usiamu yang baru ini, kita bisa buat lebih banyak kenangan indah bersama lagi, jangan lupa senyum hari ini ya, I love you endlessly... 🤍✨";
+        
+        let i = 0; let j = 0;
+        let penutupSudahMeledak = false; let grandFinaleActive = false;
+
+        window.onload = function() {
+            mulaiHujanTulipEstetik();
+        };
+
+        function bukaKado() {
+            document.getElementById('laguRomantis').play().catch(e => console.log("Lagu siap"));
+            document.getElementById('fase1').style.display = 'none';
+            document.getElementById('box-kuis').style.display = 'block';
+            resetAwalTidak();
+        }
+
+        function terbangKilat() {
+            const btnTidak = document.getElementById('tombol-tidak');
+            const pagar = document.getElementById('area-pagar');
+            const acakX = Math.floor(Math.random() * (pagar.clientWidth - 100));
+            const acakY = Math.floor(Math.random() * (pagar.clientHeight - 50));
+            btnTidak.style.left = acakX + "px"; btnTidak.style.top = acakY + "px";
+            document.getElementById('feedback-kuis').innerHTML = "Wkwkwk";
+        }
+
+        function resetAwalTidak() {
+            const btnTidak = document.getElementById('tombol-tidak');
+            btnTidak.style.right = "10px"; btnTidak.style.top = "30px";
+        }
+
+        function pilihIya() {
+            const fb = document.getElementById('feedback-kuis');
+            fb.style.color = "#00e676"; fb.innerHTML = "Hehe";
+            setTimeout(() => {
+                document.getElementById('box-kuis').style.display = 'none';
+                const utama = document.getElementById('konten-utama');
+                utama.style.display = 'block';
+                setTimeout(() => { utama.style.opacity = '1'; }, 50);
+                ketikSurat();
+                mulaiCountdownSuper(30);  // Timer Diubah ke 30 Detik
+            }, 1500);
+        }
+
+        function ketikSurat() {
+            if (i < pesanCinta.length) {
+                document.getElementById("teksSurat").innerHTML += pesanCinta.charAt(i);
+                i++; setTimeout(ketikSurat, 45);
+            }
+        }
+
+        function ketikOutroAkhir() {
+            if (j < pesanOutroAkhir.length) {
+                document.getElementById("teks-final-jalan").innerHTML += pesanOutroAkhir.charAt(j);
+                j++; setTimeout(ketikOutroAkhir, 40); 
+            }
+        }
+
+        function bukaNota(nomor) {
+            const box = document.getElementById('box-nota');
+            let isiPesan = "";
+            if (nomor === 1) isiPesan = "Pesan 1: Makasih ya udah lahir di dunia ini, Aku bersyukur sekali punya kamu🤍";
+            if (nomor === 2) isiPesan = "Pesan 2: Jangan telat makan nah cantik, kesehatannya kamu itu nomor satu buat aku🥰";
+            if (nomor === 3) isiPesan = "Pesan 3: Senyum terus yaa, semestaku itu damai kalau liat kamu bahagia✨";
+            box.innerHTML = isiPesan; box.classList.add('aktif');
+        }
+
+        function mulaiHujanTulipEstetik() {
+            setInterval(() => {
+                const elemen = document.createElement('div');
+                elemen.innerHTML = ['❤️', '💖', '🌸', '💕', '✨', '🌷'][Math.floor(Math.random() * 6)];
+                elemen.classList.add('floating-petal'); 
+                elemen.style.left = Math.random() * window.innerWidth + 'px';
+                elemen.style.fontSize = (15 + Math.random() * 20) + 'px';
+                elemen.style.animationDuration = (3.5 + Math.random() * 2) + 's';
+                document.body.appendChild(elemen);
+                setTimeout(() => elemen.remove(), 5000);
+            }, 250);
+        }
+
+        /* ================= MANAGEMENT MERGE & ACAK MEDIA (NEW) ================= */
+        /* ================= MANAGEMENT MERGE & ACAK MEDIA (FIXED) ================= */
+        function bangkitkan30FotoKenangan() {
+            const indukGaleri = document.getElementById('galeri-induk-30');
+            let wadahMedia = [];
+
+            // Memasukkan 23 file foto ke dalam list data
+            for (let f = 1; f <= 23; f++) {
+                wadahMedia.push({ jenis: 'gambar', src: `foto${f}.jpeg` });
+            }
+            // Memasukkan 7 file video ke dalam list data
+            for (let v = 1; v <= 7; v++) {
+                wadahMedia.push({ jenis: 'video', src: `video${v}.mp4` });
+            }
+
+            // Perbaikan Algoritma Fisher-Yates Shuffle agar acak sempurna & tidak double
+            for (let i = wadahMedia.length - 1; i > 0; i--) {
+                const acakJ = Math.floor(Math.random() * (i + 1));
+                // Tukar posisi secara bersih
+                let temp = wadahMedia[i];
+                wadahMedia[i] = wadahMedia[acakJ];
+                wadahMedia[acakJ] = temp;
+            }
+
+            // Kosongkan dulu isi galeri sebelum diisi ulang
+            indukGaleri.innerHTML = "";
+
+            // Loop untuk membuat struktur HTML secara dinamis berdasarkan hasil acak
+            wadahMedia.forEach((media, index) => {
+                const polaroidBox = document.createElement('div');
+                polaroidBox.classList.add('polaroid-30');
+                
+                let tagMediaHtml = '';
+                if (media.jenis === 'gambar') {
+                    tagMediaHtml = `<img src="${media.src}" alt="Kenangan #${index+1}">`;
+                } else {
+                    tagMediaHtml = `<video src="${media.src}" autoplay loop muted playsinline controls></video>`;
+                }
+
+                polaroidBox.innerHTML = `
+                    ${tagMediaHtml}
+                    <div class="caption-30">Our Memory #${index + 1} ✨</div>
+                `;
+                indukGaleri.appendChild(polaroidBox);
+            });
+        }
+        
+        function deteksiScrollReveal() {
+            if (grandFinaleActive) return;
+            const bingkaiTheatre = document.getElementById('bingkai-theatre');
+            if (bingkaiTheatre.getBoundingClientRect().top < window.innerHeight - 80) {
+                if (!penutupSudahMeledak) {
+                    bingkaiTheatre.classList.add('reveal-theatre'); 
+                    ketikOutroAkhir(); 
+                    setInterval(meledakPetasanEstetikLokal, 300);
+                    setInterval(ledakanEmojiEstetikMeriah, 400);
+                    penutupSudahMeledak = true; 
+                }
+            }
+        }
+
+        let flashSelesai = false;
+
+        function grandFinaleClose() {
+            if (grandFinaleActive) return;
+            grandFinaleActive = true;
+            
+            meledakFinaleUltimate();
+            const intervalFinale = setInterval(meledakFinaleUltimate, 150); 
+            
+            setTimeout(() => {
+                clearInterval(intervalFinale);
+                document.getElementById('body-screen').classList.add('the-grand-finale'); 
+                fadeAudioOut(document.getElementById('laguRomantis'));
+            }, 2500);
+
+            document.querySelectorAll('.floating-petal').forEach(p => p.remove());
+        }
+        
+        function fadeAudioOut(audio) {
+            let volume = 1;
+            const fadeInterval = setInterval(() => {
+                volume -= 0.05;
+                if (volume <= 0) { audio.volume = 0; audio.pause(); clearInterval(fadeInterval); } 
+                else { audio.volume = volume; }
+            }, 100);
+        }
+
+        function meledakPetasanEstetikLokal() {
+            if (grandFinaleActive) return;
+            const x = Math.random() * window.innerWidth; const y = Math.random() * window.innerHeight;
+            const warna = ['#ffb7c5', '#ff4081', '#ffea00', '#ffd700', '#e100ff', '#8a2be2', '#ffffff'];
+            for (let k = 0; k < 20; k++) {
+                const p = document.createElement('div');
+                p.style.position = 'fixed'; p.style.left = x + 'px'; p.style.top = y + 'px';
+                p.style.width = '10px'; p.style.height = '10px'; p.style.borderRadius = '50%';
+                p.style.backgroundColor = warna[Math.floor(Math.random() * warna.length)];
+                p.style.zIndex = '10000'; p.style.transition = 'all 1s cubic-bezier(0.1, 0.8, 0.3, 1)';
+                p.style.boxShadow = '0 0 12px ' + p.style.backgroundColor;
+                document.body.appendChild(p);
+                const sudut = (k * 18) * Math.PI / 180; const jarak = 60 + Math.random() * 140;
+                setTimeout(() => { p.style.transform = `translate(${Math.cos(sudut)*jarak}px, ${Math.sin(sudut)*jarak}px) scale(0)`; p.style.opacity = '0'; }, 20);
+                setTimeout(() => p.remove(), 1000);
+            }
+        }
+        
+        function meledakFinaleUltimate() {
+            const x = window.innerWidth / 2;
+            const y = window.innerHeight / 2;
+            const warnaFinale = ['#ffd700', '#ffea00', '#ffffff', '#ffb7c5', '#ff4081', '#00e676', '#00b0ff', '#e100ff'];
+            const jenisBentuk = ['circle', 'square', 'triangle', 'emoji'];
+            const ems = ['🎉', '✨', '💖', '💝', '🌸', '👑', '🥳', '❤️'];
+
+            if (!flashSelesai) {
+                const flash = document.createElement('div');
+                flash.style.position = 'fixed'; flash.style.top = '0'; flash.style.left = '0';
+                flash.style.width = '100vw'; flash.style.height = '100vh';
+                flash.style.backgroundColor = 'rgba(255, 255, 255, 0.85)'; flash.style.zIndex = '99999';
+                flash.style.transition = 'opacity 0.7s ease';
+                document.body.appendChild(flash);
+                setTimeout(() => { flash.style.opacity = '0'; setTimeout(() => flash.remove(), 700); }, 40);
+                flashSelesai = true;
+            }
+
+            const ring = document.createElement('div');
+            ring.style.position = 'fixed'; ring.style.left = x + 'px'; ring.style.top = y + 'px';
+            ring.style.width = '10px'; ring.style.height = '10px';
+            ring.style.border = '5px solid #ffb7c5'; ring.style.borderRadius = '50%';
+            ring.style.transform = 'translate(-50%, -50%)'; ring.style.zIndex = '10001';
+            ring.style.transition = 'all 1.2s cubic-bezier(0.1, 0.8, 0.2, 1)'; ring.style.opacity = '1';
+            document.body.appendChild(ring);
+            setTimeout(() => { ring.style.width = '700px'; ring.style.height = '700px'; ring.style.opacity = '0'; ring.style.borderWidth = '1px'; }, 30);
+            setTimeout(() => ring.remove(), 1200);
+
+            for (let k = 0; k < 70; k++) {
+                const p = document.createElement('div');
+                const bentuk = jenisBentuk[Math.floor(Math.random() * jenisBentuk.length)];
+                
+                p.style.position = 'fixed'; p.style.left = x + 'px'; p.style.top = y + 'px';
+                p.style.zIndex = '10002';
+                p.style.transition = 'all ' + (1.2 + Math.random() * 1.5) + 's cubic-bezier(0.1, 0.8, 0.15, 1)';
+                
+                if (bentuk === 'emoji') {
+                    p.innerText = ems[Math.floor(Math.random() * ems.length)];
+                    p.style.fontSize = (18 + Math.random() * 24) + 'px';
+                } else {
+                    const dimensi = (8 + Math.random() * 16) + 'px';
+                    p.style.width = dimensi; p.style.height = dimensi;
+                    p.style.backgroundColor = warnaFinale[Math.floor(Math.random() * warnaFinale.length)];
+                    p.style.boxShadow = '0 0 15px ' + p.style.backgroundColor;
+                    if (bentuk === 'circle') p.style.borderRadius = '50%';
+                    if (bentuk === 'triangle') p.style.clipPath = 'polygon(50% 0%, 0% 100%, 100% 100%)';
+                }
+
+                document.body.appendChild(p);
+                
+                const sudut = Math.random() * 360 * Math.PI / 180;
+                const jarakX = Math.cos(sudut) * (180 + Math.random() * 450);
+                const jarakY = Math.sin(sudut) * (180 + Math.random() * 450);
+                const putaran = Math.random() * 1080 - 540;
+
+                setTimeout(() => {
+                    p.style.transform = `translate(${jarakX}px, ${jarakY}px) scale(0) rotate(${putaran}deg)`;
+                    p.style.opacity = '0';
+                }, 20);
+                setTimeout(() => p.remove(), 2800);
+            }
+        }
+
+        function ledakanEmojiEstetikMeriah() {
+            if (grandFinaleActive) return;
+            const emoji = ['🎉', '💖', '✨', '🥳', '🎂', '💝', '👑', '🌸', '🌷'];
+            const x = Math.random() * window.innerWidth; const y = Math.random() * window.innerHeight;
+            for (let k = 0; k < 6; k++) {
+                const em = document.createElement('div'); em.innerText = emoji[Math.floor(Math.random() * emoji.length)];
+                em.style.position = 'fixed'; em.style.left = x + 'px'; em.style.top = y + 'px';
+                em.style.fontSize = '32px'; em.style.zIndex = '10001'; em.style.transition = 'all 1.2s ease-out';
+                document.body.appendChild(em);
+                setTimeout(() => { em.style.transform = `translate(${(Math.random()-0.5)*250}px, ${(Math.random()-0.5)*250-50}px) scale(1.6) rotate(${Math.random()*360}deg)`; em.style.opacity = '0'; }, 20);
+                setTimeout(() => em.remove(), 1200);
+            }
+        }
+
+        function mulaiCountdownSuper(durasi) {
+            let s = durasi;
+            const rodaWaktu = setInterval(function() {
+                s--;
+                document.getElementById("detik").innerHTML = s < 10 ? "0" + s : s;
+                if (s <= 5 && s > 0) document.getElementById("boxWaktu").classList.add("panik");
+                if (s <= 0) {
+                    clearInterval(rodaWaktu);
+                    document.getElementById("body-screen").style.animation = "gempa 0.5s ease-in-out";
+                    setTimeout(() => {
+                        document.getElementById("box-konten").style.display = "none";
+                        document.getElementById("body-screen").style.animation = "none";
+                        bangkitkan30FotoKenangan();
+                        const layarHBD = document.getElementById("layar-hbd");
+                        layarHBD.style.display = "flex";
+                        setTimeout(() => { layarHBD.style.opacity = "1"; document.getElementById("kartu").style.transform = "scale(1)"; }, 50);
+                    }, 500);
+                }
+            }, 1000);
+        }
+    </script>
+</body>
+</html>
